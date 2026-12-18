@@ -1,1 +1,19 @@
-{"updated": "2026-12-18T19:00:00+00:00", "season": 1, "leaderboard": [], "tournaments": [], "results": []}
+{
+ "updated": "2026-12-18T18:46:46+00:00",
+ "season": 2,
+ "leaderboard": [],
+ "tournaments": [
+  {
+   "id": 1,
+   "name": "test1",
+   "status": "open",
+   "size": 8,
+   "teams": [
+    "Fury"
+   ],
+   "champion": null,
+   "rounds": []
+  }
+ ],
+ "results": []
+}
