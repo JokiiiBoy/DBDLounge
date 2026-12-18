@@ -17,6 +17,7 @@
 <header class="nav">
   <a class="brand" href="#top"><span class="mark">DBD</span>Lounge</a>
   <nav>
+    <a href="#live">Live</a>
     <a href="#features">Features</a>
     <a href="#how">How it works</a>
     <a href="#scoring">Scoring</a>
@@ -41,6 +42,27 @@
       <li><strong>12</strong><span>hooks to a perfect round</span></li>
       <li><strong>8–32</strong><span>team brackets</span></li>
     </ul>
+  </section>
+
+  <section id="live" class="block">
+    <div class="live-head">
+      <h2>Live from the Lounge</h2>
+      <p class="muted" id="updated">Loading…</p>
+    </div>
+    <h3 class="sub">Tournaments</h3>
+    <div id="tourneys" class="tourneys"><p class="muted">No tournaments yet. Turn on <b>Tournament Pings</b> in <code>#get-roles</code> to hear about the first one.</p></div>
+    <div class="split live-split">
+      <div>
+        <h3 class="sub">Leaderboard <span class="muted" id="season"></span></h3>
+        <table class="board" id="board" hidden><thead><tr><th>#</th><th>Team</th><th>Rating</th><th>W</th><th>L</th><th>D</th></tr></thead><tbody></tbody></table>
+        <p class="muted empty" id="board-empty">No ranked matches yet this season.</p>
+      </div>
+      <div>
+        <h3 class="sub">Recent results</h3>
+        <ul class="results" id="results"></ul>
+        <p class="muted empty" id="results-empty">No results yet.</p>
+      </div>
+    </div>
   </section>
 
   <section id="features" class="block">
@@ -198,5 +220,6 @@
 <footer>
   <p>DBDLounge is a fan community and isn't affiliated with Behaviour Interactive. Dead by Daylight is a trademark of Behaviour Interactive Inc.</p>
 </footer>
+<script src="live.js"></script>
 </body>
 </html>
