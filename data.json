@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:01:10+00:00",
+ "updated": "2026-12-30T20:55:10+00:00",
  "season": 2,
  "leaderboard": [],
  "tournaments": [
@@ -8,9 +8,7 @@
    "name": "Xmas",
    "status": "open",
    "size": 8,
-   "teams": [
-    "Fury"
-   ],
+   "teams": [],
    "champion": null,
    "rounds": []
   }
